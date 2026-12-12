@@ -3,7 +3,7 @@
 # pinned here so the test suite can run without installing the full (heavy)
 # requirements file.
 pytest>=9.2.0
-cryptography>=50.0.2
+cryptography>=51.0.1
 PyJWT>=2.15.1
 python-dotenv>=1.2.4
 
