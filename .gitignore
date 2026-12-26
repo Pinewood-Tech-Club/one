@@ -27,6 +27,7 @@ frontend/.yarn/*
 !frontend/.yarn/versions
 frontend/coverage/
 frontend/.next/
+frontend/.source/
 frontend/out/
 frontend/build/
 frontend/.env*
