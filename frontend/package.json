@@ -13,14 +13,14 @@
   "dependencies": {
     "@types/mdx": "^2.0.14",
     "fumadocs-core": "16.20.6",
-    "fumadocs-mdx": "^15.6.6",
+    "fumadocs-mdx": "16.1.6",
     "fumadocs-ui": "16.20.6",
     "highlight.js": "^11.13.0",
     "katex": "0.19.1",
-    "lucide-react": "1.92.0",
-    "next": "16.5.2",
+    "lucide-react": "1.94.0",
+    "next": "16.5.3",
     "next-themes": "^0.4.6",
-    "posthog-js": "1.462.0",
+    "posthog-js": "1.467.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-markdown": "^10.1.0",
@@ -36,7 +36,7 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "eslint": "^9.39.5",
-    "eslint-config-next": "16.5.2",
+    "eslint-config-next": "16.5.3",
     "eslint-plugin-react-hooks": "^7.1.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
@@ -44,13 +44,16 @@
   "pnpm": {
     "overrides": {
       "highlight.js": "11.13.0",
-      "lucide-react": "1.92.0",
+      "lucide-react": "1.94.0",
       "motion": "13.2.0",
       "framer-motion": "13.2.0",
       "motion-dom": "13.2.0",
       "motion-utils": "13.0.0",
       "zod": "4.6.7",
-      "hast-util-from-html": "2.1.0"
+      "hast-util-from-html": "2.1.0",
+      "cross-spawn": "7.1.2",
+      "semver@6.3.1": "6.3.2",
+      "katex": "0.19.1"
     }
   }
 }
