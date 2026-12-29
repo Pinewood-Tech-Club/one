@@ -12,14 +12,14 @@ Jinja2==3.1.6
 MarkupSafe==3.0.4
 oauthlib==4.0.1
 pycparser==3.12
-python-dotenv==1.2.4
+python-dotenv==1.2.5
 requests==2.34.2
 requests-oauthlib==2.0.0
 schoolopy==0.3.1
 urllib3==2.8.1
 Werkzeug==3.1.9
 PyJWT==2.15.1
-openai==3.74.1
+openai==3.75.0
 redis==8.2.1
 google-api-python-client==2.204.1
 google-auth==2.63.7
