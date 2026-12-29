@@ -5,7 +5,7 @@
 pytest>=9.2.0
 cryptography>=51.0.1
 PyJWT>=2.15.1
-python-dotenv>=1.2.4
+python-dotenv>=1.2.5
 
 # Mutation testing. mutmut 3.x is pytest-native and reads its config from the
 # [tool.mutmut] section of pyproject.toml. See tests/README.md.
